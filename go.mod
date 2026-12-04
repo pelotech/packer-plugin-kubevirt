@@ -14,7 +14,7 @@ require (
 	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
 	kubevirt.io/api v1.10.0
 	kubevirt.io/client-go v1.10.0
-	kubevirt.io/containerized-data-importer-api v1.66.1
+	kubevirt.io/containerized-data-importer-api v1.67.0
 )
 
 replace (
