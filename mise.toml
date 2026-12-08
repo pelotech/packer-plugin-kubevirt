@@ -7,7 +7,7 @@ kubectl = "1.37.3"
 prek = "0.5.12"
 goreleaser = "2.20.3"
 actionlint = "1.7.12"
-ansible-core = "2.22.0"
+ansible-core = "2.22.1"
 aws-cli = "2.43.0"
 jq = "1.8.2"
 # virtctl, and the version of KubeVirt the tests install
