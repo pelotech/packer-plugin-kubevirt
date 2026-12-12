@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.2.2](https://github.com/pelotech/packer-plugin-kubevirt/compare/v0.2.1...v0.2.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update k8s.io/utils digest to ca04ba5 ([#184](https://github.com/pelotech/packer-plugin-kubevirt/issues/184)) ([aabe0b2](https://github.com/pelotech/packer-plugin-kubevirt/commit/aabe0b29b217e021ac9d9daa42ce37f4aa39aad7))
+* **deps:** update kubernetes monorepo to v0.37.2 ([#191](https://github.com/pelotech/packer-plugin-kubevirt/issues/191)) ([83478f2](https://github.com/pelotech/packer-plugin-kubevirt/commit/83478f2db0561b76fc0123af42b3e5e4aad5fc65))
+* **deps:** update kubernetes monorepo to v0.37.3 ([#246](https://github.com/pelotech/packer-plugin-kubevirt/issues/246)) ([5e6e41a](https://github.com/pelotech/packer-plugin-kubevirt/commit/5e6e41a6048e7b05e4536c1925d885759ad88a74))
+* **deps:** update kubevirt to v1.10.0 ([#230](https://github.com/pelotech/packer-plugin-kubevirt/issues/230)) ([a83476e](https://github.com/pelotech/packer-plugin-kubevirt/commit/a83476e07d4af7801c466acf13bcc21a23434a4a))
+* **deps:** update kubevirt to v1.9.1 ([#162](https://github.com/pelotech/packer-plugin-kubevirt/issues/162)) ([fcfcbf4](https://github.com/pelotech/packer-plugin-kubevirt/commit/fcfcbf4d9138384f039a74d4e01522b118714cf3))
+* **deps:** update module github.com/hashicorp/packer-plugin-sdk to v0.6.12 ([#151](https://github.com/pelotech/packer-plugin-kubevirt/issues/151)) ([90b9378](https://github.com/pelotech/packer-plugin-kubevirt/commit/90b9378ebc546ad2bd8820826054b4d24637968c))
+* **deps:** update module github.com/hashicorp/packer-plugin-sdk to v0.6.13 ([#178](https://github.com/pelotech/packer-plugin-kubevirt/issues/178)) ([96966ec](https://github.com/pelotech/packer-plugin-kubevirt/commit/96966ec48fe2d7a6393065a1258dd981947afeae))
+* **deps:** update module github.com/hashicorp/packer-plugin-sdk to v0.6.14 ([#237](https://github.com/pelotech/packer-plugin-kubevirt/issues/237)) ([7672855](https://github.com/pelotech/packer-plugin-kubevirt/commit/76728553f8d0050123126576d4c2d79830fe03eb))
+* **deps:** update module github.com/zclconf/go-cty to v1.20.0 ([#208](https://github.com/pelotech/packer-plugin-kubevirt/issues/208)) ([b19711b](https://github.com/pelotech/packer-plugin-kubevirt/commit/b19711bfbef5402201b6b303d692f55e49b0bb1e))
+* **deps:** update module golang.org/x/crypto to v0.58.0 ([#158](https://github.com/pelotech/packer-plugin-kubevirt/issues/158)) ([7737bea](https://github.com/pelotech/packer-plugin-kubevirt/commit/7737bea0cbf3c5bf1487211055da3e879214d1ea))
+* **deps:** update module golang.org/x/crypto to v0.59.0 ([#216](https://github.com/pelotech/packer-plugin-kubevirt/issues/216)) ([1adbf34](https://github.com/pelotech/packer-plugin-kubevirt/commit/1adbf340636145f523fb225eacd58ea4e48e06a3))
+* **deps:** update module golang.org/x/crypto to v0.60.0 ([#268](https://github.com/pelotech/packer-plugin-kubevirt/issues/268)) ([1e02cf1](https://github.com/pelotech/packer-plugin-kubevirt/commit/1e02cf1070a98a5b799097efb8265705189f91ca))
+* **deps:** update module kubevirt.io/containerized-data-importer-api to v1.67.0 ([#248](https://github.com/pelotech/packer-plugin-kubevirt/issues/248)) ([e01d7b3](https://github.com/pelotech/packer-plugin-kubevirt/commit/e01d7b3aa619f588884d0e2069e8c9c4f57f8312))
+
 ## [0.2.1](https://github.com/pelotech/packer-plugin-kubevirt/compare/v0.2.0...v0.2.1) (2026-09-28)
 
 
