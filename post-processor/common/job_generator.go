@@ -275,7 +275,7 @@ func GenerateS3UploaderJob(export *exportv1.VirtualMachineExport, opts S3Uploade
 
 	upload := corev1.Container{
 		Name:  "upload",
-		Image: "amazon/aws-cli:2.43.7",
+		Image: "amazon/aws-cli:2.44.0",
 		Command: []string{
 			"/bin/sh",
 			"-c",
